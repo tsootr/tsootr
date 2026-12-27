@@ -1,0 +1,72 @@
+# Tsootr
+
+**Simple tools for the cloud, and the language they are written in.**
+
+Tsootr is becoming an ecosystem, with a programming language at its center. The name comes from the Malagasy word *tsotra*: "simple", "smooth".
+
+This is a whole web service, with its test:
+
+```tsootr
+import std/http.{BadRequest, Request, Response, Router, Server, Status, TestClient};
+
+fn routes() -> Router => Router.new().get("/hello/:name", hello);
+
+fn hello(req: Request) -> Response fails BadRequest {
+    Response.text(Status.Ok, "Hello, {try req.param("name")}!")
+}
+
+fn main() -> () fails Error {
+    try (try Server.bind("127.0.0.1:8080")).serve(routes());
+}
+
+test "it greets" {
+    val app = TestClient.new(routes());
+    expect_eq(app.get("/hello/Soa").text(), "Hello, Soa!");
+}
+```
+
+## What we promise
+
+- **Developers first.** One tool builds, tests and formats. An error message says what is wrong, and what to write instead.
+- **Made for cloud services and system tools.** That is what the language, the library and the tools are designed for.
+- **Tests are easy to write.** A test stands next to the code. The clock, the network and the files can be replaced by fakes, without a framework.
+- **Easy on your eyes.** The syntax is simple and the API is elegant, so a long `.tsr` file won't tire you.
+- **Quiet when idle.** The service above needs about 1.5 MB of memory, and almost no processor time while it waits.
+- **Memory safe by default.** Ordinary Tsootr can't corrupt memory. With `@system` or C you still can, but the code will be elegant.
+
+## What we don't promise, but keep an eye on
+
+- **To be the fastest language.** We care about speed, but we don't chase benchmarks.
+- **Desktop and mobile apps.** They may work one day. They don't decide how Tsootr is designed.
+
+## What we want to build
+
+The language comes first. After it, written in Tsootr:
+
+- a home for your code, with CI/CD
+- a storage server that speaks S3
+- tools for AI
+- and more, once these are good
+
+None of them exists yet.
+
+## Where it stands
+
+Tsootr is in development, and the language can still change. The compiler checks, runs, tests and formats programs, and builds them for Linux on x86-64. A large part of the standard library is still missing.
+
+The largest program so far is [Tsidy](https://github.com/tsootr/tsidy), an emulator of the first Game Boy. It plays a whole game to its ending.
+
+## Start here
+
+- [Getting started](https://github.com/tsootr/book/blob/main/01-getting-started.md), the first chapter of the [book](https://github.com/tsootr/book)
+- [bootstrap](https://github.com/tsootr/bootstrap): the compiler, and how to build it
+- [examples](https://github.com/tsootr/examples), and [a first small game](https://github.com/tsootr/sdl/tree/main/examples/apples)
+
+| More | |
+|---|---|
+| [reference](https://github.com/tsootr/reference), [std-docs](https://github.com/tsootr/std-docs) | the exact rules, and the pages of the standard library |
+| [std](https://github.com/tsootr/std), [tests](https://github.com/tsootr/tests) | the standard library, and a test for each rule |
+| [lang](https://github.com/tsootr/lang) | the place for the compiler written in Tsootr |
+| [sdl](https://github.com/tsootr/sdl), [editors](https://github.com/tsootr/editors) | windows and sound, and support for editors |
+
+Website: tsootr.org (coming soon)
