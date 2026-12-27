@@ -37,7 +37,7 @@ test "it greets" {
 ## What we don't promise, but keep an eye on
 
 - **To be the fastest language.** We care about speed, but we don't chase benchmarks.
-- **Desktop and mobile apps.** They may work one day. They don't decide how Tsootr is designed.
+- **Desktop and mobile apps.** They may work one day. They don't decide how Tsootr is designed. The only ones we plan are for fun: the emulator [Tsidy](https://github.com/tsootr/tsidy), the game engine Ages and its game Elatra. Developers need to relax too.
 
 ## What we want to build
 
@@ -49,6 +49,14 @@ The language comes first. After it, written in Tsootr:
 - and more, once these are good
 
 None of them exists yet.
+
+## Tsootr and Blood
+
+Tsootr has a lot in common with [Blood](https://github.com/anomalyco/blood), another new language. In both, a function says which services it uses and how it can fail, memory is safe without a garbage collector, and tests stand next to the code.
+
+I didn't know Blood when I started Tsootr, so the similarity is an accident. Both seem to borrow from the same languages, such as Swift, Rust and Zig. Or maybe it's because Tsootr was written together with Claude Opus 5.6.
+
+The goals are different. Blood wants to be a language for building anything. Tsootr is made for cloud services and system tools. If you want to build a desktop app, have a look at Blood.
 
 ## Where it stands
 
