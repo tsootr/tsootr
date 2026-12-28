@@ -72,7 +72,7 @@ The largest program so far is [Tsidy](https://github.com/tsootr/tsidy), an emula
 
 | More | |
 |---|---|
-| [reference](https://github.com/tsootr/reference), [std-docs](https://github.com/tsootr/std-docs) | the exact rules, and the pages of the standard library |
+| [reference](https://github.com/tsootr/lang/blob/main/docs/reference/README.md), [std-docs](https://github.com/tsootr/std-docs) | the exact rules, and the pages of the standard library |
 | [std](https://github.com/tsootr/std), [tests](https://github.com/tsootr/tests) | the standard library, and a test for each rule |
 | [lang](https://github.com/tsootr/lang) | the place for the compiler written in Tsootr |
 | [sdl](https://github.com/tsootr/sdl), [editors](https://github.com/tsootr/editors) | windows and sound, and support for editors |
