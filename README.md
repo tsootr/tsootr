@@ -67,14 +67,15 @@ The largest program so far is [Tsidy](https://github.com/tsootr/tsidy), an emula
 ## Start here
 
 - [Getting started](https://github.com/tsootr/book/blob/main/01-getting-started.md), the first chapter of the [book](https://github.com/tsootr/book)
-- [bootstrap](https://github.com/tsootr/bootstrap): the compiler, and how to build it
+- [Install Tsootr](https://tsootr.org/start.html) on Linux: `curl -fsSL https://tsootr.org/install.sh | sh`
 - [examples](https://github.com/tsootr/examples), and [a first small game](https://github.com/tsootr/sdl/tree/main/examples/apples)
 
 | More | |
 |---|---|
 | [reference](https://github.com/tsootr/lang/blob/main/docs/reference/README.md), [standard library](https://github.com/tsootr/lang/blob/main/docs/std/README.md) | the exact rules, and the pages of each module |
-| [lang](https://github.com/tsootr/lang) | the compiler in Tsootr, which is being written, and the [sources of the standard library](https://github.com/tsootr/lang/tree/main/std) |
-| [tests](https://github.com/tsootr/tests) | a test for each rule |
-| [sdl](https://github.com/tsootr/sdl), [editors](https://github.com/tsootr/editors) | windows and sound, and support for editors |
+| [lang](https://github.com/tsootr/lang) | the compiler, which is written in Tsootr, and the [sources of the standard library](https://github.com/tsootr/lang/tree/main/std) |
+| [bootstrap](https://github.com/tsootr/bootstrap) | the first compiler, in Rust, which builds `lang` |
+| [tests](https://github.com/tsootr/tests) | programs that test the language |
+| [sdl](https://github.com/tsootr/sdl), [editors](https://github.com/tsootr/lang/blob/main/editors/README.md) | windows and sound, and support for editors |
 
-Website: tsootr.org (coming soon)
+Website: [tsootr.org](https://tsootr.org)
